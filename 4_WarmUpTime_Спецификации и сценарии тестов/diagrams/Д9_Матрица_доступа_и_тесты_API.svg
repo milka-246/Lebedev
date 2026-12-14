@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1088" viewBox="0 0 2600 1088">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#16202e" text-anchor="start" font-weight="bold">Матрица доступа «8 таблиц × 4 роли»: какой автотест проверяет каждую ячейку</text>
+<text x="2576.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55606e" text-anchor="end" font-weight="normal">Концепция, табл. 18; test_access_matrix.py — 32 ячейки, все покрыты, включая запреты</text>
+<rect x="30.0" y="110.0" width="300.0" height="60.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="180.0" y="147.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="middle" font-weight="bold">Таблица</text>
+<rect x="330.0" y="110.0" width="560.0" height="60.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="610.0" y="147.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="middle" font-weight="bold">Пользователь</text>
+<rect x="890.0" y="110.0" width="560.0" height="60.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1170.0" y="147.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="middle" font-weight="bold">Тренер</text>
+<rect x="1450.0" y="110.0" width="560.0" height="60.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1730.0" y="147.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="middle" font-weight="bold">Врач</text>
+<rect x="2010.0" y="110.0" width="560.0" height="60.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2290.0" y="147.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="middle" font-weight="bold">Администратор</text>
+<rect x="30.0" y="170.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="225.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">Users</text>
+<rect x="330.0" y="170.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="204.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R, U свои</text>
+<text x="346.0" y="238.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ users_table, password_change</text>
+<rect x="890.0" y="170.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="204.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R подопечные</text>
+<text x="906.0" y="238.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ users_table</text>
+<rect x="1450.0" y="170.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="204.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R пациенты</text>
+<text x="1466.0" y="238.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ users_table</text>
+<rect x="2010.0" y="170.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="204.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="238.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ users_table, blocked_user</text>
+<rect x="30.0" y="266.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">UserProfiles</text>
+<rect x="330.0" y="266.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="300.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD свой</text>
+<text x="346.0" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ profiles_table, register</text>
+<rect x="890.0" y="266.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="300.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R подопечные, без мед.</text>
+<text x="906.0" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ profiles_table</text>
+<rect x="1450.0" y="266.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="300.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R, U* только лимит</text>
+<text x="1466.0" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ profiles_table, updated_at</text>
+<rect x="2010.0" y="266.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="300.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ profiles_table</text>
+<rect x="30.0" y="362.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="417.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">Exercises</text>
+<rect x="330.0" y="362.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="396.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R</text>
+<text x="346.0" y="430.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ exercises_table</text>
+<rect x="890.0" y="362.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="396.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R</text>
+<text x="906.0" y="430.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ exercises_table</text>
+<rect x="1450.0" y="362.0" width="560.0" height="96.0" rx="0" fill="#f6f8fb" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="396.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#b5470b" text-anchor="start" font-weight="bold">– (403)</text>
+<text x="1466.0" y="430.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ exercises_table</text>
+<rect x="2010.0" y="362.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="396.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="430.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ exercises_table, exercise_in_use</text>
+<rect x="30.0" y="458.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="513.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">Workouts</text>
+<rect x="330.0" y="458.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="492.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R системные и свои</text>
+<text x="346.0" y="526.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ user_sees…, user_cannot_modify, generate</text>
+<rect x="890.0" y="458.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="492.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD свои</text>
+<text x="906.0" y="526.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ coach_crud_own</text>
+<rect x="1450.0" y="458.0" width="560.0" height="96.0" rx="0" fill="#f6f8fb" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="492.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#b5470b" text-anchor="start" font-weight="bold">– (403)</text>
+<text x="1466.0" y="526.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ doctor_has_no_workout</text>
+<rect x="2010.0" y="458.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="492.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="526.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ admin_system_workouts</text>
+<rect x="30.0" y="554.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="609.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">WorkoutExercises</text>
+<rect x="330.0" y="554.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="588.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R в доступных</text>
+<text x="346.0" y="622.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ user_sees_system…</text>
+<rect x="890.0" y="554.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="588.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD в своих</text>
+<text x="906.0" y="622.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ coach_crud_own (порядок)</text>
+<rect x="1450.0" y="554.0" width="560.0" height="96.0" rx="0" fill="#f6f8fb" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="588.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#b5470b" text-anchor="start" font-weight="bold">– (403)</text>
+<text x="1466.0" y="622.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ doctor_has_no_workout</text>
+<rect x="2010.0" y="554.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="588.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="622.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ admin_system, exercise_in_use</text>
+<rect x="30.0" y="650.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="705.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">ActivitySessions</text>
+<rect x="330.0" y="650.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="684.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">C, R свои</text>
+<text x="346.0" y="718.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ sessions_table, time_validation</text>
+<rect x="890.0" y="650.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="684.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R подопечные</text>
+<text x="906.0" y="718.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ sessions_table, stats</text>
+<rect x="1450.0" y="650.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="684.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R пациенты</text>
+<text x="1466.0" y="718.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ sessions_table</text>
+<rect x="2010.0" y="650.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="684.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="718.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ sessions_table</text>
+<rect x="30.0" y="746.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="801.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">BreaksLog</text>
+<rect x="330.0" y="746.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="780.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">C, R свои</text>
+<text x="346.0" y="814.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ breaks_table</text>
+<rect x="890.0" y="746.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="780.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R подопечные</text>
+<text x="906.0" y="814.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ breaks_table</text>
+<rect x="1450.0" y="746.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="780.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R пациенты</text>
+<text x="1466.0" y="814.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ breaks_table</text>
+<rect x="2010.0" y="746.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="780.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="814.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ breaks_table</text>
+<rect x="30.0" y="842.0" width="300.0" height="96.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="46.0" y="897.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#16202e" text-anchor="start" font-weight="bold">UserConnections</text>
+<rect x="330.0" y="842.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="346.0" y="876.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">R, U принять/отклонить</text>
+<text x="346.0" y="910.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ connection_lifecycle, rules</text>
+<rect x="890.0" y="842.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="906.0" y="876.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">C, R, U свои</text>
+<text x="906.0" y="910.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ connection_rules, lifecycle</text>
+<rect x="1450.0" y="842.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="1466.0" y="876.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">C, R, U свои</text>
+<text x="1466.0" y="910.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ connection_lifecycle</text>
+<rect x="2010.0" y="842.0" width="560.0" height="96.0" rx="0" fill="#e2f3e4" stroke="#2a62a8" stroke-width="2.2"/>
+<text x="2026.0" y="876.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="start" font-weight="bold">CRUD</text>
+<text x="2026.0" y="910.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ connection_rules</text>
+<text x="30.0" y="968.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#55606e" text-anchor="start" font-weight="normal">* Врач меняет только max_sitting_limit_minutes; изменение другого поля → 403 (test_profiles_table).</text>
+<text x="30.0" y="996.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#55606e" text-anchor="start" font-weight="normal">Специалист видит данные только при связи active: pending и revoked → 403 (test_users_table, test_connection_lifecycle). Имена тестов — без префикса test_.</text>
+<text x="20.0" y="1055.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="bold">Значки:</text>
+<rect x="100.0" y="1038.0" width="172.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="108.0" y="1055.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ автотест, пройден</text>
+<rect x="286.8" y="1038.0" width="242.8" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="294.8" y="1055.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ ручная проверка выполнена</text>
+<rect x="543.7" y="1038.0" width="318.9" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="551.7" y="1055.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ запланировано (стабилизация, пилот)</text>
+<rect x="876.6" y="1038.0" width="300.3" height="24.0" rx="11" fill="#fdebd9" stroke="#c25b00" stroke-width="1.4"/>
+<text x="884.6" y="1055.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#8a3c00" text-anchor="start" font-weight="normal">⚠ здесь найдена ошибка, исправлена</text>
+</svg>

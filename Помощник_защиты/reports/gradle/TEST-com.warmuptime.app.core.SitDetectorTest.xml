@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.warmuptime.app.core.SitDetectorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-25T11:48:30" hostname="milka-OMEN-by-HP-Laptop-16-c0xxx" time="0.002">
+  <properties/>
+  <testcase name="tooFewSamplesIsUnknown" classname="com.warmuptime.app.core.SitDetectorTest" time="0.001"/>
+  <testcase name="strongShakingWithoutStepsIsWalkingNotSitting" classname="com.warmuptime.app.core.SitDetectorTest" time="0.0"/>
+  <testcase name="classifiesBasicPostures" classname="com.warmuptime.app.core.SitDetectorTest" time="0.001"/>
+  <testcase name="builderComputesFeatures" classname="com.warmuptime.app.core.SitDetectorTest" time="0.0"/>
+  <testcase name="stepsAloneMeanWalking" classname="com.warmuptime.app.core.SitDetectorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

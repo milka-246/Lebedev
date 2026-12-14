@@ -1,0 +1,8 @@
+# Сервер
+server/.venv/
+__pycache__/
+*.pyc
+server/*.db
+.pytest_cache/
+.env
+# Android — см. android/.gitignore

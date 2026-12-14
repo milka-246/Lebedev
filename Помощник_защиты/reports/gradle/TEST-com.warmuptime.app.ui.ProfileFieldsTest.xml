@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.warmuptime.app.ui.ProfileFieldsTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-25T11:48:31" hostname="milka-OMEN-by-HP-Laptop-16-c0xxx" time="0.01">
+  <properties/>
+  <testcase name="userEditIsKept" classname="com.warmuptime.app.ui.ProfileFieldsTest" time="0.007"/>
+  <testcase name="textFieldsIgnoreSurroundingSpaces" classname="com.warmuptime.app.ui.ProfileFieldsTest" time="0.001"/>
+  <testcase name="savedValueIsNormalized" classname="com.warmuptime.app.ui.ProfileFieldsTest" time="0.0"/>
+  <testcase name="numberComparison" classname="com.warmuptime.app.ui.ProfileFieldsTest" time="0.0"/>
+  <testcase name="untouchedFieldTakesServerValue" classname="com.warmuptime.app.ui.ProfileFieldsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

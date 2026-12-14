@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3300" height="1780" viewBox="0 0 3300 1780">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#16202e" text-anchor="start" font-weight="bold">Классы ядра клиента и их тестовые классы (JUnit)</text>
+<text x="3276.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55606e" text-anchor="end" font-weight="normal">по рис. 10 ФС; зелёные — тестовые классы, пунктир «проверяет»</text>
+<rect x="355.0" y="90.0" width="560.0" height="191.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="355.0" y="90.0" width="560.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="635.0" y="109.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, Т1»</text>
+<text x="635.0" y="132.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SitDetectorTest</text>
+<line x1="355" y1="154" x2="915" y2="154" stroke="#2e7d32" stroke-width="2"/>
+<text x="367.0" y="177.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ classifiesBasicPostures  TC-DET-01…04</text>
+<text x="367.0" y="200.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ stepsAloneMeanWalking  TC-DET-05</text>
+<text x="367.0" y="223.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ tooFewSamplesIsUnknown  TC-DET-06</text>
+<text x="367.0" y="246.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ strongShakingWithout…  TC-DET-07</text>
+<text x="367.0" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ builderComputesFeatures  TC-DET-08</text>
+<rect x="1330.0" y="90.0" width="560.0" height="260.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="1330.0" y="90.0" width="560.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="1610.0" y="109.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, Т2»</text>
+<text x="1610.0" y="132.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SittingTrackerTest</text>
+<line x1="1330" y1="154" x2="1890" y2="154" stroke="#2e7d32" stroke-width="2"/>
+<text x="1342.0" y="177.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ accumulatesSitting  TC-TRK-01</text>
+<text x="1342.0" y="200.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ shortStandUpDoesNotReset  TC-TRK-02</text>
+<text x="1342.0" y="223.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ phoneOnTableCounts…  TC-TRK-03</text>
+<text x="1342.0" y="246.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ shortGapBetween…  TC-TRK-04</text>
+<text x="1342.0" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ walkingThirtyStepsIsBreak  TC-TRK-05</text>
+<text x="1342.0" y="292.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ longStandingIsBreak  TC-TRK-06</text>
+<text x="1342.0" y="315.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ longGapResetsWithoutBreak  TC-TRK-07</text>
+<text x="1342.0" y="338.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ manualBreakResets  TC-TRK-08</text>
+<rect x="1980.0" y="90.0" width="560.0" height="214.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="1980.0" y="90.0" width="560.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="2260.0" y="109.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, Т3»</text>
+<text x="2260.0" y="132.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">ReminderPolicyTest</text>
+<line x1="1980" y1="154" x2="2540" y2="154" stroke="#2e7d32" stroke-width="2"/>
+<text x="1992.0" y="177.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ remindsAfterLimit  TC-REM-01</text>
+<text x="1992.0" y="200.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ repeatsWithGrowing…  TC-REM-02</text>
+<text x="1992.0" y="223.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ respectsSchedule  TC-REM-04</text>
+<text x="1992.0" y="246.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ quietHoursWithinOneDay  TC-REM-05</text>
+<text x="1992.0" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ pausesDuringCallAndDnd  TC-REM-06</text>
+<text x="1992.0" y="292.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ snoozeDelaysReminder  TC-REM-07</text>
+<rect x="2630.0" y="90.0" width="560.0" height="99.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="2630.0" y="90.0" width="560.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="2910.0" y="109.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, Т1»</text>
+<text x="2910.0" y="132.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">LabelAgreementTest</text>
+<line x1="2630" y1="154" x2="3190" y2="154" stroke="#2e7d32" stroke-width="2"/>
+<text x="2642.0" y="177.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ countsMatchesAndErrors  TC-DET-09</text>
+<rect x="30.0" y="470.0" width="560.0" height="156.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="30.0" y="470.0" width="560.0" height="40.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="310.0" y="497.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SensorWindowBuilder</text>
+<text x="42.0" y="533.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- accel / gyro / steps накопители</text>
+<line x1="30" y1="545" x2="590" y2="545" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="568.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ addAccel(x, y, z) / addGyro(…)</text>
+<text x="42.0" y="591.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ addSteps(n)</text>
+<text x="42.0" y="614.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ build(start, end): SensorWindow</text>
+<rect x="680.0" y="470.0" width="560.0" height="110.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="680.0" y="470.0" width="560.0" height="40.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="960.0" y="497.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SitDetector</text>
+<text x="692.0" y="533.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- config: DetectorConfig (пороги ФС, табл. 14)</text>
+<line x1="680" y1="545" x2="1240" y2="545" stroke="#2a62a8" stroke-width="2"/>
+<text x="692.0" y="568.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ classify(w: SensorWindow): Posture</text>
+<rect x="1330.0" y="470.0" width="560.0" height="179.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="1330.0" y="470.0" width="560.0" height="40.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="1610.0" y="497.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SittingTracker</text>
+<text x="1342.0" y="533.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ sittingSeconds: Long</text>
+<text x="1342.0" y="556.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- pending steps / walking / upright</text>
+<line x1="1330" y1="568" x2="1890" y2="568" stroke="#2a62a8" stroke-width="2"/>
+<text x="1342.0" y="591.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onWindow(w, posture): TrackerEvent?</text>
+<text x="1342.0" y="614.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ manualBreak(): BreakTaken</text>
+<text x="1342.0" y="637.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ restore(seconds, lastEnd)</text>
+<rect x="1980.0" y="470.0" width="560.0" height="156.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="1980.0" y="470.0" width="560.0" height="40.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="2260.0" y="497.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">ReminderPolicy</text>
+<text x="1992.0" y="533.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ remindersInSession: Int</text>
+<line x1="1980" y1="545" x2="2540" y2="545" stroke="#2a62a8" stroke-width="2"/>
+<text x="1992.0" y="568.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ decide(settings, ctx): Decision</text>
+<text x="1992.0" y="591.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onReminderShown(now)</text>
+<text x="1992.0" y="614.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onSessionReset()</text>
+<rect x="2630.0" y="470.0" width="560.0" height="133.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="2630.0" y="470.0" width="560.0" height="40.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="2910.0" y="497.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">LabelAgreement</text>
+<text x="2642.0" y="533.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ labeled, matched, falseSitting, missedSitting</text>
+<line x1="2630" y1="545" x2="3190" y2="545" stroke="#2a62a8" stroke-width="2"/>
+<text x="2642.0" y="568.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ add(label, posture)</text>
+<text x="2642.0" y="591.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ accuracyPercent: Int</text>
+<rect x="980.0" y="830.0" width="900.0" height="264.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="980.0" y="830.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="1430.0" y="849.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«Android Service»</text>
+<text x="1430.0" y="872.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">MonitorService</text>
+<text x="992.0" y="905.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- builder, detector, tracker, policy, recorder, journal</text>
+<line x1="980" y1="917" x2="1880" y2="917" stroke="#2a62a8" stroke-width="2"/>
+<text x="992.0" y="940.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- processWindow() раз в 10 с</text>
+<text x="992.0" y="963.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- checkReminder(settings, now)</text>
+<text x="992.0" y="986.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- onBreak(event) / snooze(min)</text>
+<line x1="980" y1="998" x2="1880" y2="998" stroke="#2a62a8" stroke-width="2"/>
+<text x="992.0" y="1020.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="990.0" y="1028.0" width="196.2" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="998.0" y="1045.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ TC-INS-01…06 запуск</text>
+<rect x="1192.2" y="1028.0" width="205.8" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="1200.2" y="1045.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ TC-REM-03, TC-UC-03</text>
+<rect x="1404.0" y="1028.0" width="144.0" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="1412.0" y="1045.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ TC-NFR-01…05</text>
+<line x1="980" y1="1063" x2="1880" y2="1063" stroke="#2a62a8" stroke-width="2"/>
+<text x="992.0" y="1085.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">Склеивает классы ядра и Android API; автотестами не покрыт — проверяется на телефоне и в пилоте</text>
+<rect x="30.0" y="1230.0" width="560.0" height="156.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="30.0" y="1230.0" width="560.0" height="40.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="310.0" y="1257.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SessionRecorder</text>
+<text x="42.0" y="1293.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ startMillis, steps, reminded</text>
+<line x1="30" y1="1305" x2="590" y2="1305" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="1328.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onWindow(w, counted, sitting)</text>
+<text x="42.0" y="1351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onReminder()</text>
+<text x="42.0" y="1374.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ finish(end, sec, break): SessionRecord?</text>
+<rect x="680.0" y="1230.0" width="560.0" height="179.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="680.0" y="1230.0" width="560.0" height="40.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="960.0" y="1257.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">BreakJournal</text>
+<text x="692.0" y="1293.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ pending: PendingBreak?</text>
+<line x1="680" y1="1305" x2="1240" y2="1305" stroke="#2a62a8" stroke-width="2"/>
+<text x="692.0" y="1328.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onReminder(now, workoutId)</text>
+<text x="692.0" y="1351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onPostponed() / onAccepted(now)</text>
+<text x="692.0" y="1374.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onWorkoutFinished(now, id, sec)</text>
+<text x="692.0" y="1397.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ onSessionLost() / tick(now)</text>
+<rect x="1330.0" y="1230.0" width="560.0" height="122.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="1330.0" y="1230.0" width="560.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="1610.0" y="1249.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«ui, SettingsScreen»</text>
+<text x="1610.0" y="1272.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">ProfileFields</text>
+<line x1="1330" y1="1294" x2="1890" y2="1294" stroke="#2a62a8" stroke-width="2"/>
+<text x="1342.0" y="1317.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ mergeProfileField(current, base, incoming)</text>
+<text x="1342.0" y="1340.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ sameNumber(a, b) / sameText(a, b)</text>
+<rect x="1980.0" y="1230.0" width="560.0" height="168.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="1980.0" y="1230.0" width="560.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="2260.0" y="1249.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«data»</text>
+<text x="2260.0" y="1272.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SyncManager + SyncStore</text>
+<text x="1992.0" y="1305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ очередь до 2000, пакеты по 100</text>
+<line x1="1980" y1="1317" x2="2540" y2="1317" stroke="#2a62a8" stroke-width="2"/>
+<text x="1992.0" y="1340.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ sync(context): Boolean</text>
+<text x="1992.0" y="1363.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ requestSync(context, 1500 мс)</text>
+<text x="1992.0" y="1386.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ chooseWorkout(list, rotation)</text>
+<rect x="2630.0" y="1230.0" width="560.0" height="145.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="2630.0" y="1230.0" width="560.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="2910.0" y="1249.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«net»</text>
+<text x="2910.0" y="1272.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">ApiClient</text>
+<text x="2642.0" y="1305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">- baseUrl, token</text>
+<line x1="2630" y1="1317" x2="3190" y2="1317" stroke="#2a62a8" stroke-width="2"/>
+<text x="2642.0" y="1340.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ get / post / put / patch / delete</text>
+<text x="2642.0" y="1363.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">PATCH → POST + X-HTTP-Method-Override</text>
+<rect x="30.0" y="1560.0" width="560.0" height="99.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="30.0" y="1560.0" width="560.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="310.0" y="1579.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, Т4»</text>
+<text x="310.0" y="1602.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">SessionRecorderTest</text>
+<line x1="30" y1="1624" x2="590" y2="1624" stroke="#2e7d32" stroke-width="2"/>
+<text x="42.0" y="1647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ 4 теста  TC-SES-01…04</text>
+<rect x="680.0" y="1560.0" width="560.0" height="99.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="680.0" y="1560.0" width="560.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="960.0" y="1579.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, Т4»</text>
+<text x="960.0" y="1602.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">BreakJournalTest</text>
+<line x1="680" y1="1624" x2="1240" y2="1624" stroke="#2e7d32" stroke-width="2"/>
+<text x="692.0" y="1647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ 7 тестов  TC-BRK-01…07</text>
+<rect x="1330.0" y="1560.0" width="560.0" height="122.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="1330.0" y="1560.0" width="560.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="1610.0" y="1579.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, регрессия D-09»</text>
+<text x="1610.0" y="1602.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">ProfileFieldsTest</text>
+<line x1="1330" y1="1624" x2="1890" y2="1624" stroke="#2e7d32" stroke-width="2"/>
+<text x="1342.0" y="1647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ 5 тестов: правка сохраняется,</text>
+<text x="1342.0" y="1670.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">   сервер обновляет нетронутые поля</text>
+<rect x="2280.0" y="1560.0" width="580.0" height="122.0" rx="0" fill="#f3faf4" stroke="#2e7d32" stroke-width="2.4"/>
+<rect x="2280.0" y="1560.0" width="580.0" height="52.0" rx="0" fill="#cfe9d3" stroke="#2e7d32" stroke-width="2.4"/>
+<text x="2570.0" y="1579.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«test, сквозной, живой сервер»</text>
+<text x="2570.0" y="1602.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">ServerIntegrationTest</text>
+<line x1="2280" y1="1624" x2="2860" y2="1624" stroke="#2e7d32" stroke-width="2"/>
+<text x="2292.0" y="1647.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ fullClientScenario  TC-UC-02, SYN-02, 05, CON-05</text>
+<text x="2292.0" y="1670.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">✔ wrongPasswordGivesReadableError  TC-ACC-05</text>
+<path d="M1430.0,830.0 L1430.0,790.0 L310.0,790.0 L310.0,626.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M303.5,640.0 L310.0,626.0 L316.5,640.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1430.0,830.0 L1430.0,790.0 L960.0,790.0 L960.0,580.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M953.5,594.0 L960.0,580.0 L966.5,594.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1430.0,830.0 L1430.0,790.0 L1610.0,790.0 L1610.0,649.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1603.5,663.0 L1610.0,649.0 L1616.5,663.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1430.0,830.0 L1430.0,790.0 L2260.0,790.0 L2260.0,626.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M2253.5,640.0 L2260.0,626.0 L2266.5,640.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1430.0,1094.0 L1430.0,1195.0 L310.0,1195.0 L310.0,1230.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M316.5,1216.0 L310.0,1230.0 L303.5,1216.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1430.0,1094.0 L1430.0,1195.0 L960.0,1195.0 L960.0,1230.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M966.5,1216.0 L960.0,1230.0 L953.5,1216.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1430.0,1094.0 L1430.0,1195.0 L2260.0,1195.0 L2260.0,1230.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M2266.5,1216.0 L2260.0,1230.0 L2253.5,1216.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M2540.0,1314.0 L2540.0,1302.5 L2630.0,1302.5" fill="none" stroke="#3b4556" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M2616.0,1296.0 L2630.0,1302.5 L2616.0,1309.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="2548.0" y="1300.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">«use»</text>
+<path d="M495.0,281.0 L495.0,440.0 L310.0,440.0 L310.0,470.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M316.5,456.0 L310.0,470.0 L303.5,456.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M775.0,281.0 L775.0,440.0 L960.0,440.0 L960.0,470.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M966.5,456.0 L960.0,470.0 L953.5,456.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="1000.0" y="432.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="normal" font-style="italic">«проверяет»</text>
+<path d="M1610.0,350.0 L1610.0,470.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M1616.5,456.0 L1610.0,470.0 L1603.5,456.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M2260.0,304.0 L2260.0,470.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M2266.5,456.0 L2260.0,470.0 L2253.5,456.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M2910.0,189.0 L2910.0,470.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M2916.5,456.0 L2910.0,470.0 L2903.5,456.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M310.0,1560.0 L310.0,1386.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M303.5,1400.0 L310.0,1386.0 L316.5,1400.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M960.0,1560.0 L960.0,1409.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M953.5,1423.0 L960.0,1409.0 L966.5,1423.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M1610.0,1560.0 L1610.0,1352.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M1603.5,1366.0 L1610.0,1352.0 L1616.5,1366.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M2396.0,1560.0 L2396.0,1530.0 L2260.0,1530.0 L2260.0,1398.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M2253.5,1412.0 L2260.0,1398.0 L2266.5,1412.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<path d="M2744.0,1560.0 L2744.0,1530.0 L2910.0,1530.0 L2910.0,1375.0" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M2903.5,1389.0 L2910.0,1375.0 L2916.5,1389.0" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="2640.0" y="1522.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="normal" font-style="italic">«проверяет» + сервер :8765</text>
+<text x="20.0" y="1747.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="bold">Значки:</text>
+<rect x="100.0" y="1730.0" width="172.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="108.0" y="1747.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ автотест, пройден</text>
+<rect x="286.8" y="1730.0" width="242.8" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="294.8" y="1747.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ ручная проверка выполнена</text>
+<rect x="543.7" y="1730.0" width="318.9" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="551.7" y="1747.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ запланировано (стабилизация, пилот)</text>
+<rect x="876.6" y="1730.0" width="300.3" height="24.0" rx="11" fill="#fdebd9" stroke="#c25b00" stroke-width="1.4"/>
+<text x="884.6" y="1747.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#8a3c00" text-anchor="start" font-weight="normal">⚠ здесь найдена ошибка, исправлена</text>
+<text x="1200.9" y="1747.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal">Клиент: 31 тест ядра + 5 регрессии D-09 + 2 сквозных = 38</text>
+</svg>

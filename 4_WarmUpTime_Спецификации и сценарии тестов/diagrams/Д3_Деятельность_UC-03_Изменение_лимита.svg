@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="2030" viewBox="0 0 2200 2030">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#16202e" text-anchor="start" font-weight="bold">UC-03. Изменение лимита сидения — как работает и чем проверено</text>
+<text x="2176.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55606e" text-anchor="end" font-weight="normal">по рис. 4 ФС; тест Т9 (ошибки D-01, D-08, D-09 найдены здесь)</text>
+<rect x="0.0" y="70.0" width="520.0" height="70.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<rect x="0.0" y="140.0" width="520.0" height="1830.0" rx="0" fill="none" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="260.0" y="114.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16202e" text-anchor="middle" font-weight="bold">Пользователь</text>
+<rect x="520.0" y="70.0" width="600.0" height="70.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<rect x="520.0" y="140.0" width="600.0" height="1830.0" rx="0" fill="none" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="820.0" y="114.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16202e" text-anchor="middle" font-weight="bold">Приложение</text>
+<rect x="1120.0" y="70.0" width="560.0" height="70.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<rect x="1120.0" y="140.0" width="560.0" height="1830.0" rx="0" fill="none" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1400.0" y="114.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16202e" text-anchor="middle" font-weight="bold">Сервер</text>
+<rect x="1680.0" y="70.0" width="520.0" height="70.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<rect x="1680.0" y="140.0" width="520.0" height="1830.0" rx="0" fill="none" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1940.0" y="114.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16202e" text-anchor="middle" font-weight="bold">Врач</text>
+<path d="M260.0,204.0 L260.0,260.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M266.5,246.0 L260.0,260.0 L253.5,246.0 Z" fill="#3b4556"/>
+<path d="M1940.0,204.0 L1940.0,270.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1946.5,256.0 L1940.0,270.0 L1933.5,256.0 Z" fill="#3b4556"/>
+<path d="M490.0,313.5 L820.0,313.5 L820.0,470.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M826.5,456.0 L820.0,470.0 L813.5,456.0 Z" fill="#3b4556"/>
+<path d="M1710.0,338.0 L1400.0,338.0 L1400.0,490.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1406.5,476.0 L1400.0,490.0 L1393.5,476.0 Z" fill="#3b4556"/>
+<path d="M820.0,577.0 L820.0,690.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M826.5,676.0 L820.0,690.0 L813.5,676.0 Z" fill="#3b4556"/>
+<path d="M1400.0,597.0 L1400.0,755.0 L1070.0,755.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1084.0,761.5 L1070.0,755.0 L1084.0,748.5 Z" fill="#3b4556"/>
+<text x="1070.0" y="750.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[ближайшая синхронизация]</text>
+<path d="M820.0,820.0 L820.0,950.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M826.5,936.0 L820.0,950.0 L813.5,936.0 Z" fill="#3b4556"/>
+<path d="M655.0,1010.0 L546.0,1010.0 L546.0,755.0 L570.0,755.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M556.0,748.5 L570.0,755.0 L556.0,761.5 Z" fill="#3b4556"/>
+<text x="270.0" y="1000.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[нет: правка ждёт в очереди]</text>
+<path d="M820.0,1070.0 L820.0,1150.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M826.5,1136.0 L820.0,1150.0 L813.5,1136.0 Z" fill="#3b4556"/>
+<text x="830.0" y="1096.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[да]</text>
+<path d="M1000.0,1215.0 L1165.0,1215.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1151.0,1208.5 L1165.0,1215.0 L1151.0,1221.5 Z" fill="#3b4556"/>
+<text x="1010.0" y="1206.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[да]</text>
+<path d="M820.0,1280.0 L820.0,1390.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M826.5,1376.0 L820.0,1390.0 L813.5,1376.0 Z" fill="#3b4556"/>
+<text x="830.0" y="1306.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[нет]</text>
+<path d="M820.0,1503.0 L820.0,1610.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M826.5,1596.0 L820.0,1610.0 L813.5,1596.0 Z" fill="#3b4556"/>
+<path d="M1400.0,1249.0 L1400.0,1678.0 L1070.0,1678.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1084.0,1684.5 L1070.0,1678.0 L1084.0,1671.5 Z" fill="#3b4556"/>
+<path d="M820.0,1746.0 L820.0,1850.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M826.5,1836.0 L820.0,1850.0 L813.5,1836.0 Z" fill="#3b4556"/>
+<circle cx="260.0" cy="187.0" r="17" fill="#16202e"/>
+<circle cx="1940.0" cy="187.0" r="17" fill="#16202e"/>
+<rect x="30.0" y="260.0" width="460.0" height="107.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="260.0" y="295.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Выбрать лимит в «Настройках»: 30/45/60/90</text>
+<text x="260.0" y="318.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">мин или ползунок 15–120</text>
+<rect x="168.3" y="335.0" width="183.3" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="176.3" y="352.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ TC-LIM-01, 02 ≤ 3 с</text>
+<rect x="1710.0" y="270.0" width="460.0" height="136.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1940.0" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Изменить безопасный лимит в карточке</text>
+<text x="1940.0" y="328.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">пациента</text>
+<rect x="1722.0" y="345.0" width="223.9" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1730.0" y="362.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-03 только лимит</text>
+<rect x="1722.0" y="374.0" width="251.3" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1730.0" y="391.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-05 сквозной: 35 мин</text>
+<rect x="605.0" y="470.0" width="430.0" height="107.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="820.0" y="505.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Через 1,5 с после последнего изменения</text>
+<text x="820.0" y="528.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">запросить синхронизацию</text>
+<rect x="718.6" y="545.0" width="202.9" height="24.0" rx="11" fill="#fdebd9" stroke="#c25b00" stroke-width="1.4"/>
+<text x="726.6" y="562.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#8a3c00" text-anchor="start" font-weight="normal">⚠ D-08 было: раз в 5 мин</text>
+<rect x="1165.0" y="490.0" width="470.0" height="107.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1400.0" y="525.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Сохранить лимит, проверить 10–240, обновить</text>
+<text x="1400.0" y="548.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">updated_at</text>
+<rect x="1227.1" y="565.0" width="225.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1235.1" y="582.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-04 лимит 5 → 422</text>
+<rect x="1458.1" y="565.0" width="114.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1466.1" y="582.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-LIM-06</text>
+<rect x="570.0" y="690.0" width="500.0" height="130.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="820.0" y="725.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Синхронизация профиля (после правки, при</text>
+<text x="820.0" y="748.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">открытии приложения на любой вкладке, по</text>
+<text x="820.0" y="771.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">расписанию)</text>
+<rect x="609.9" y="788.0" width="273.1" height="24.0" rx="11" fill="#fdebd9" stroke="#c25b00" stroke-width="1.4"/>
+<text x="617.9" y="805.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#8a3c00" text-anchor="start" font-weight="normal">⚠ D-01 была только на «Сегодня»</text>
+<rect x="889.0" y="788.0" width="141.1" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="897.0" y="805.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ TC-LIM-03…05</text>
+<path d="M820.0,950.0 L985.0,1010.0 L820.0,1070.0 L655.0,1010.0 Z" fill="#ffffff" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="820.0" y="1015.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">Есть сеть?</text>
+<rect x="955.0" y="1060.0" width="145.1" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="963.0" y="1077.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ TC-SYN-06, 07</text>
+<path d="M820.0,1150.0 L1000.0,1215.0 L820.0,1280.0 L640.0,1215.0 Z" fill="#ffffff" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="820.0" y="1211.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">Правка на телефоне позже</text>
+<text x="820.0" y="1230.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">серверной?</text>
+<rect x="556.8" y="1286.0" width="247.2" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="564.8" y="1303.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ TC-LIM-07 конфликт офлайн</text>
+<rect x="1165.0" y="1165.0" width="470.0" height="84.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1400.0" y="1200.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Принять лимит с телефона, обновить updated_at</text>
+<rect x="1342.6" y="1217.0" width="114.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1350.6" y="1234.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-LIM-06</text>
+<rect x="605.0" y="1390.0" width="430.0" height="113.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="820.0" y="1425.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Принять лимит и профиль с сервера</text>
+<rect x="617.0" y="1442.0" width="238.4" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="625.0" y="1459.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ D-09: ProfileFieldsTest ×5</text>
+<rect x="617.0" y="1471.0" width="165.5" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="625.0" y="1488.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ D-09 на телефоне</text>
+<rect x="570.0" y="1610.0" width="500.0" height="136.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="820.0" y="1645.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Показать «Совпадает с сервером: N мин»;</text>
+<text x="820.0" y="1668.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">напоминания используют новый лимит</text>
+<rect x="582.0" y="1685.0" width="181.0" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="590.0" y="1702.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ TC-LIM-01 подпись</text>
+<rect x="582.0" y="1714.0" width="315.7" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="590.0" y="1731.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ Т3 ReminderPolicy: лимит из профиля</text>
+<circle cx="820.0" cy="1870.0" r="19" fill="#fff" stroke="#16202e" stroke-width="2.5"/>
+<circle cx="820.0" cy="1870.0" r="12" fill="#16202e"/>
+<text x="20.0" y="2005.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="bold">Значки:</text>
+<rect x="100.0" y="1988.0" width="172.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="108.0" y="2005.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ автотест, пройден</text>
+<rect x="286.8" y="1988.0" width="242.8" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="294.8" y="2005.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ ручная проверка выполнена</text>
+<rect x="543.7" y="1988.0" width="318.9" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="551.7" y="2005.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ запланировано (стабилизация, пилот)</text>
+<rect x="876.6" y="1988.0" width="300.3" height="24.0" rx="11" fill="#fdebd9" stroke="#c25b00" stroke-width="1.4"/>
+<text x="884.6" y="2005.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#8a3c00" text-anchor="start" font-weight="normal">⚠ здесь найдена ошибка, исправлена</text>
+</svg>

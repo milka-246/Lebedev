@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1820" height="2130" viewBox="0 0 1820 2130">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#16202e" text-anchor="start" font-weight="bold">UC-04. Связь клиент ↔ специалист — как работает и чем проверено</text>
+<text x="1796.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55606e" text-anchor="end" font-weight="normal">по рис. 5 ФС; тест Т7 (TC-CON-…)</text>
+<rect x="0.0" y="70.0" width="600.0" height="70.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<rect x="0.0" y="140.0" width="600.0" height="1930.0" rx="0" fill="none" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="300.0" y="114.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16202e" text-anchor="middle" font-weight="bold">Тренер или врач</text>
+<rect x="600.0" y="70.0" width="620.0" height="70.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<rect x="600.0" y="140.0" width="620.0" height="1930.0" rx="0" fill="none" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="910.0" y="114.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16202e" text-anchor="middle" font-weight="bold">Сервер</text>
+<rect x="1220.0" y="70.0" width="600.0" height="70.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<rect x="1220.0" y="140.0" width="600.0" height="1930.0" rx="0" fill="none" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1520.0" y="114.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16202e" text-anchor="middle" font-weight="bold">Пользователь</text>
+<path d="M300.0,204.0 L300.0,250.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M306.5,236.0 L300.0,250.0 L293.5,236.0 Z" fill="#3b4556"/>
+<path d="M550.0,303.5 L910.0,303.5 L910.0,470.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M916.5,456.0 L910.0,470.0 L903.5,456.0 Z" fill="#3b4556"/>
+<path d="M720.0,545.0 L550.0,545.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M564.0,551.5 L550.0,545.0 L564.0,538.5 Z" fill="#3b4556"/>
+<text x="670.3" y="536.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[нет]</text>
+<path d="M110.0,526.0 L58.0,526.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M72.0,532.5 L58.0,526.0 L72.0,519.5 Z" fill="#3b4556"/>
+<path d="M910.0,620.0 L910.0,720.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M916.5,706.0 L910.0,720.0 L903.5,706.0 Z" fill="#3b4556"/>
+<text x="920.0" y="646.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[да]</text>
+<path d="M745.0,780.0 L550.0,780.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M564.0,786.5 L550.0,780.0 L564.0,773.5 Z" fill="#3b4556"/>
+<text x="704.9" y="771.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[да]</text>
+<path d="M110.0,766.0 L58.0,766.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M72.0,772.5 L58.0,766.0 L72.0,759.5 Z" fill="#3b4556"/>
+<path d="M910.0,840.0 L910.0,930.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M916.5,916.0 L910.0,930.0 L903.5,916.0 Z" fill="#3b4556"/>
+<text x="920.0" y="866.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[нет]</text>
+<path d="M1170.0,998.0 L1520.0,998.0 L1520.0,1130.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1526.5,1116.0 L1520.0,1130.0 L1513.5,1116.0 Z" fill="#3b4556"/>
+<path d="M1520.0,1243.0 L1520.0,1350.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1526.5,1336.0 L1520.0,1350.0 L1513.5,1336.0 Z" fill="#3b4556"/>
+<path d="M1355.0,1410.0 L1170.0,1410.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1184.0,1416.5 L1170.0,1410.0 L1184.0,1403.5 Z" fill="#3b4556"/>
+<text x="1246.1" y="1401.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[«Принять»]</text>
+<path d="M650.0,1433.0 L300.0,1433.0 L300.0,1590.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M306.5,1576.0 L300.0,1590.0 L293.5,1576.0 Z" fill="#3b4556"/>
+<path d="M1520.0,1470.0 L1520.0,1686.5 L1170.0,1686.5" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M1184.0,1693.0 L1170.0,1686.5 L1184.0,1680.0 Z" fill="#3b4556"/>
+<text x="1520.0" y="1570.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#b5470b" text-anchor="start" font-weight="normal" font-style="italic">[«Отклонить»]</text>
+<path d="M300.0,1726.0 L300.0,1850.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M306.5,1836.0 L300.0,1850.0 L293.5,1836.0 Z" fill="#3b4556"/>
+<path d="M910.0,1743.0 L910.0,1910.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<path d="M916.5,1896.0 L910.0,1910.0 L903.5,1896.0 Z" fill="#3b4556"/>
+<circle cx="300.0" cy="187.0" r="17" fill="#16202e"/>
+<rect x="50.0" y="250.0" width="500.0" height="107.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="300.0" y="285.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">На вкладке «Клиенты» / «Пациенты» ввести email</text>
+<text x="300.0" y="308.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">пользователя и отправить запрос</text>
+<rect x="143.3" y="325.0" width="313.4" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="151.3" y="342.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ TC-CON-09, TC-UC-05 в приложении</text>
+<path d="M910.0,470.0 L1100.0,545.0 L910.0,620.0 L720.0,545.0 Z" fill="#ffffff" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="910.0" y="532.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">Email существует и это</text>
+<text x="910.0" y="551.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">пользователь (не</text>
+<text x="910.0" y="570.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">специалист)?</text>
+<rect x="704.0" y="626.0" width="190.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="712.0" y="643.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-06: 404, 400</text>
+<rect x="110.0" y="490.0" width="440.0" height="72.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="330.0" y="525.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Получить отказ: связь возможна только с</text>
+<text x="330.0" y="548.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">пользователем</text>
+<circle cx="38.0" cy="526.0" r="19" fill="#fff" stroke="#16202e" stroke-width="2.5"/>
+<circle cx="38.0" cy="526.0" r="12" fill="#16202e"/>
+<path d="M910.0,720.0 L1075.0,780.0 L910.0,840.0 L745.0,780.0 Z" fill="#ffffff" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="910.0" y="776.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">Запрос или связь уже</text>
+<text x="910.0" y="795.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">есть?</text>
+<rect x="673.9" y="846.0" width="220.1" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="681.9" y="863.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-02 повтор → 409</text>
+<rect x="110.0" y="730.0" width="440.0" height="72.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="330.0" y="765.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Получить ошибку «Запрос уже отправлен или</text>
+<text x="330.0" y="788.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">связь активна»</text>
+<circle cx="38.0" cy="766.0" r="19" fill="#fff" stroke="#16202e" stroke-width="2.5"/>
+<circle cx="38.0" cy="766.0" r="12" fill="#16202e"/>
+<rect x="650.0" y="930.0" width="520.0" height="136.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="910.0" y="965.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Создать связь со статусом pending; данные</text>
+<text x="910.0" y="988.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">пользователя пока закрыты</text>
+<rect x="662.0" y="1005.0" width="326.2" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="670.0" y="1022.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-01 test_connection_lifecycle</text>
+<rect x="662.0" y="1034.0" width="347.5" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="670.0" y="1051.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-06 пользователь сам не создаёт</text>
+<rect x="1270.0" y="1130.0" width="500.0" height="113.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1520.0" y="1165.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Увидеть запрос в «Настройки → Мои специалисты»</text>
+<rect x="1282.0" y="1182.0" width="263.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1290.0" y="1199.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-07 видит только свои</text>
+<rect x="1282.0" y="1211.0" width="215.1" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="1290.0" y="1228.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ TC-CON-09 на телефоне</text>
+<path d="M1520.0,1350.0 L1685.0,1410.0 L1520.0,1470.0 L1355.0,1410.0 Z" fill="#ffffff" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="1520.0" y="1415.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="middle" font-weight="normal">Принять запрос?</text>
+<rect x="1204.0" y="1476.0" width="300.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1212.0" y="1493.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-02 специалист сам не активирует</text>
+<rect x="650.0" y="1365.0" width="520.0" height="136.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="910.0" y="1400.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Перевести связь в active: профиль, сессии, журнал,</text>
+<text x="910.0" y="1423.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">статистика открыты</text>
+<rect x="662.0" y="1440.0" width="117.7" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="670.0" y="1457.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-03</text>
+<rect x="785.7" y="1440.0" width="200.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="793.7" y="1457.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-01, 11, 13, 14</text>
+<rect x="662.0" y="1469.0" width="298.5" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="670.0" y="1486.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-SYN-05 через POST + Override</text>
+<rect x="50.0" y="1590.0" width="500.0" height="136.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="300.0" y="1625.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Открыть карточку пользователя: профиль,</text>
+<text x="300.0" y="1648.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">статистика, журнал</text>
+<rect x="62.0" y="1665.0" width="300.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="70.0" y="1682.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-02 тренер без мед. данных</text>
+<rect x="62.0" y="1694.0" width="192.7" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="70.0" y="1711.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-05 сквозной</text>
+<rect x="650.0" y="1630.0" width="520.0" height="113.0" rx="18" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.5"/>
+<text x="910.0" y="1665.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16202e" text-anchor="middle" font-weight="normal">Перевести связь в revoked: данные снова недоступны</text>
+<rect x="662.0" y="1682.0" width="377.5" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="670.0" y="1699.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-04 разрыв и повторное приглашение</text>
+<rect x="662.0" y="1711.0" width="342.6" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="670.0" y="1728.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-08 вернуть может только админ</text>
+<circle cx="300.0" cy="1870.0" r="19" fill="#fff" stroke="#16202e" stroke-width="2.5"/>
+<circle cx="300.0" cy="1870.0" r="12" fill="#16202e"/>
+<circle cx="910.0" cy="1930.0" r="19" fill="#fff" stroke="#16202e" stroke-width="2.5"/>
+<circle cx="910.0" cy="1930.0" r="12" fill="#16202e"/>
+<text x="20.0" y="2105.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="bold">Значки:</text>
+<rect x="100.0" y="2088.0" width="172.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="108.0" y="2105.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ автотест, пройден</text>
+<rect x="286.8" y="2088.0" width="242.8" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="294.8" y="2105.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ ручная проверка выполнена</text>
+<rect x="543.7" y="2088.0" width="318.9" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="551.7" y="2105.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ запланировано (стабилизация, пилот)</text>
+<rect x="876.6" y="2088.0" width="300.3" height="24.0" rx="11" fill="#fdebd9" stroke="#c25b00" stroke-width="1.4"/>
+<text x="884.6" y="2105.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#8a3c00" text-anchor="start" font-weight="normal">⚠ здесь найдена ошибка, исправлена</text>
+</svg>

@@ -1,0 +1,33 @@
+# Локальный и тестовый стенд: PostgreSQL + сервер WarmUp Time.
+# Запуск: docker compose up --build  →  API http://localhost:8000/docs, админка http://localhost:8000/admin/
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: warmup
+      POSTGRES_USER: warmup
+      POSTGRES_PASSWORD: warmup
+    ports:
+      - "5433:5432"   # 5433 на хосте, чтобы не конфликтовать с локальным PostgreSQL
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U warmup -d warmup"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  server:
+    build: ./server
+    environment:
+      DATABASE_URL: postgresql+psycopg://warmup:warmup@db:5432/warmup
+      JWT_SECRET: ${JWT_SECRET:-dev-secret-change-me}
+      SEED_DEMO: ${SEED_DEMO:-true}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WarmUp Time — администрирование</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1d2330; --muted: #667085; --line: #e3e6eb;
+    --accent: #2e7d5b; --accent-ink: #fff; --danger: #c0392b; --chip: #eef3f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171c; --card: #1c2027; --text: #e7e9ee; --muted: #9aa3b2; --line: #2c323c;
+            --accent: #5cc193; --accent-ink: #0e1a14; --danger: #ef6b5b; --chip: #22302a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--text); }
+  header { display: flex; align-items: center; gap: 16px; padding: 12px 20px; background: var(--card);
+           border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; }
+  header .who { margin-left: auto; color: var(--muted); }
+  nav button { background: none; border: 0; padding: 8px 12px; border-radius: 8px; color: var(--muted); cursor: pointer; font: inherit; }
+  nav button.on { background: var(--chip); color: var(--text); font-weight: 600; }
+  main { max-width: 1100px; margin: 20px auto; padding: 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+  .card h2 { font-size: 16px; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; font-size: 13px; }
+  .scroll { overflow-x: auto; }
+  input, select, textarea { font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px;
+                            background: var(--bg); color: var(--text); }
+  textarea { width: 100%; min-height: 60px; }
+  button.btn { font: inherit; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--accent);
+               background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+  button.ghost { background: transparent; color: var(--accent); }
+  button.danger { border-color: var(--danger); background: transparent; color: var(--danger); }
+  button.small { padding: 3px 9px; font-size: 13px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px; }
+  .muted { color: var(--muted); }
+  .chip { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--chip); font-size: 13px; }
+  .blocked { color: var(--danger); }
+  #login { max-width: 360px; margin: 80px auto; }
+  #login input { width: 100%; margin-bottom: 8px; }
+  #toast { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); background: var(--text); color: var(--bg);
+           padding: 8px 16px; border-radius: 8px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+  #toast.show { opacity: .92; }
+  .picked { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; min-height: 28px; }
+  .picked .chip { cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="toast"></div>
+<script>
+const API = "/api/v1";
+const ROLES = { user: "Пользователь", coach: "Тренер", doctor: "Врач", admin: "Администратор" };
+const DIFF = { easy: "лёгкое", medium: "среднее", hard: "сложное" };
+const CONN = { active: "активна", pending: "ожидает", revoked: "отозвана" };
+let token = localStorage.getItem("wut_token");
+let me = null, tab = "users";
+const state = { users: [], exercises: [], workouts: [], connections: [], picked: [] };
+
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 2200); }
+
+async function api(path, opts = {}) {
+  const r = await fetch(API + path, {
+    ...opts,
+    headers: { "Content-Type": "application/json", ...(token ? { Authorization: "Bearer " + token } : {}) },
+    body: opts.body ? JSON.stringify(opts.body) : undefined,
+  });
+  if (r.status === 401) { logout(); throw new Error("Сессия истекла"); }
+  if (r.status === 204) return null;
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    const d = data.detail;
+    throw new Error(Array.isArray(d) ? d.map(x => x.msg).join("; ") : d || r.statusText);
+  }
+  return data;
+}
+const run = fn => async (...a) => { try { await fn(...a); } catch (e) { toast(e.message); } };
+
+function logout() { token = null; me = null; localStorage.removeItem("wut_token"); render(); }
+
+// --- Вход -------------------------------------------------------------------------
+function loginView() {
+  return `<div id="login" class="card">
+    <h2>WarmUp Time · администрирование</h2>
+    <form id="loginForm">
+      <input name="email" placeholder="Email" value="admin@warmup.local" autocomplete="username">
+      <input name="password" type="password" placeholder="Пароль" autocomplete="current-password">
+      <button class="btn" style="width:100%">Войти</button>
+    </form>
+    <p class="muted">Панель доступна только роли «Администратор».</p>
+  </div>`;
+}
+const doLogin = run(async e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const res = await api("/auth/login", { method: "POST", body: { email: f.get("email"), password: f.get("password") } });
+  if (res.user.role !== "admin") throw new Error("Нужна учётная запись администратора");
+  token = res.access_token; localStorage.setItem("wut_token", token); me = res.user;
+  await loadAll(); render();
+});
+
+// --- Данные -----------------------------------------------------------------------
+async function loadAll() {
+  [state.users, state.exercises, state.workouts, state.connections] = await Promise.all([
+    api("/users"), api("/exercises"), api("/workouts"), api("/connections"),
+  ]);
+}
+const userName = id => { const u = state.users.find(x => x.id === id); return u ? `${u.first_name} ${u.last_name}`.trim() || u.email : id == null ? "—" : `#${id}`; };
+
+// --- Пользователи -------------------------------------------------------------------
+function usersView() {
+  const opts = (sel) => Object.entries(ROLES).map(([k, v]) => `<option value="${k}" ${k === sel ? "selected" : ""}>${v}</option>`).join("");
+  return `<div class="card"><h2>Новая учётная запись</h2>
+    <form id="userForm" class="grid">
+      <input name="email" placeholder="Email" required>
+      <input name="password" placeholder="Пароль (от 6 символов)" required>
+      <input name="first_name" placeholder="Имя">
+      <input name="last_name" placeholder="Фамилия">
+      <select name="role">${opts("user")}</select>
+      <button class="btn">Создать</button>
+    </form></div>
+  <div class="card"><h2>Учётные записи (${state.users.length})</h2><div class="scroll"><table>
+    <tr><th>ID</th><th>Email</th><th>Имя</th><th>Роль</th><th>Статус</th><th>Создан</th><th></th></tr>
+    ${state.users.map(u => `<tr>
+      <td>${u.id}</td><td>${esc(u.email)}</td><td>${esc(u.first_name)} ${esc(u.last_name)}</td>
+      <td><select data-role="${u.id}" ${u.id === me.id ? "disabled" : ""}>${opts(u.role)}</select></td>
+      <td>${u.is_active ? '<span class="chip">активен</span>' : '<span class="chip blocked">заблокирован</span>'}</td>
+      <td class="muted">${new Date(u.created_at).toLocaleDateString("ru")}</td>
+      <td class="row">${u.id === me.id ? '<span class="muted">это вы</span>' : `
+        <button class="btn ghost small" data-block="${u.id}">${u.is_active ? "Заблокировать" : "Разблокировать"}</button>
+        <button class="btn danger small" data-deluser="${u.id}">Удалить</button>`}</td>
+    </tr>`).join("")}
+  </table></div></div>`;
+}
+const createUser = run(async e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  await api("/users", { method: "POST", body: f });
+  toast("Учётная запись создана"); await loadAll(); render();
+});
+
+// --- Упражнения ----------------------------------------------------------------------
+let editingExercise = null;
+function exercisesView() {
+  const e = state.exercises.find(x => x.id === editingExercise) || {};
+  const dOpts = Object.entries(DIFF).map(([k, v]) => `<option value="${k}" ${k === (e.difficulty_level || "easy") ? "selected" : ""}>${v}</option>`).join("");
+  return `<div class="card"><h2>${e.id ? "Изменить упражнение #" + e.id : "Новое упражнение"}</h2>
+    <form id="exForm">
+      <div class="grid">
+        <input name="title" placeholder="Название" value="${esc(e.title)}" required>
+        <input name="duration_sec" type="number" min="5" max="1800" placeholder="Длительность, с" value="${e.duration_sec || 30}" required>
+        <select name="difficulty_level">${dOpts}</select>
+      </div>
+      <p><textarea name="description" placeholder="Как выполнять">${esc(e.description)}</textarea></p>
+      <div class="row"><button class="btn">${e.id ? "Сохранить" : "Добавить"}</button>
+      ${e.id ? '<button type="button" class="btn ghost" id="exCancel">Отмена</button>' : ""}</div>
+    </form></div>
+  <div class="card"><h2>Справочник упражнений (${state.exercises.length})</h2><div class="scroll"><table>
+    <tr><th>ID</th><th>Название</th><th>Описание</th><th>Сек</th><th>Сложность</th><th></th></tr>
+    ${state.exercises.map(x => `<tr><td>${x.id}</td><td>${esc(x.title)}</td><td class="muted">${esc(x.description)}</td>
+      <td>${x.duration_sec}</td><td>${DIFF[x.difficulty_level]}</td>
+      <td class="row"><button class="btn ghost small" data-editex="${x.id}">Изменить</button>
+      <button class="btn danger small" data-delex="${x.id}">Удалить</button></td></tr>`).join("")}
+  </table></div></div>`;
+}
+const saveExercise = run(async e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  f.duration_sec = +f.duration_sec;
+  if (editingExercise) await api(`/exercises/${editingExercise}`, { method: "PUT", body: f });
+  else await api("/exercises", { method: "POST", body: f });
+  editingExercise = null; toast("Сохранено"); await loadAll(); render();
+});
+
+// --- Комплексы ----------------------------------------------------------------------
+function workoutsView() {
+  const users = state.users.filter(u => u.role === "user");
+  return `<div class="card"><h2>Новый системный комплекс</h2>
+    <form id="wForm">
+      <div class="grid">
+        <input name="title" placeholder="Название комплекса" required>
+        <select name="assigned_to_user_id"><option value="">Общий (для всех)</option>
+          ${users.map(u => `<option value="${u.id}">Персональный: ${esc(userName(u.id))}</option>`).join("")}</select>
+      </div>
+      <p class="muted">Нажимайте на упражнения, чтобы добавить их по порядку; на добавленное — чтобы убрать.</p>
+      <div class="picked" id="picked">${state.picked.map((id, i) => `<span class="chip" data-unpick="${i}">${i + 1}. ${esc(state.exercises.find(x => x.id === id)?.title)} ✕</span>`).join("") || '<span class="muted">пока пусто</span>'}</div>
+      <div class="row">${state.exercises.map(x => `<button type="button" class="btn ghost small" data-pick="${x.id}">${esc(x.title)} · ${x.duration_sec} с</button>`).join("")}</div>
+      <p><button class="btn">Создать комплекс</button></p>
+    </form></div>
+  <div class="card"><h2>Все комплексы (${state.workouts.length})</h2><div class="scroll"><table>
+    <tr><th>ID</th><th>Название</th><th>Тип</th><th>Автор</th><th>Назначен</th><th>Состав</th><th></th></tr>
+    ${state.workouts.map(w => `<tr><td>${w.id}</td><td>${esc(w.title)}</td>
+      <td><span class="chip">${w.type === "system" ? "системный" : "от тренера"}</span></td>
+      <td>${w.creator_id ? esc(userName(w.creator_id)) : "система"}</td>
+      <td>${w.assigned_to_user_id ? esc(userName(w.assigned_to_user_id)) : "всем"}</td>
+      <td class="muted">${w.items.map(i => esc(i.exercise.title)).join(" → ")} <br>${Math.round(w.total_duration_sec / 6) / 10} мин</td>
+      <td><button class="btn danger small" data-delw="${w.id}">Удалить</button></td></tr>`).join("")}
+  </table></div></div>`;
+}
+const saveWorkout = run(async e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  if (!state.picked.length) throw new Error("Добавьте хотя бы одно упражнение");
+  await api("/workouts", { method: "POST", body: {
+    title: f.title, assigned_to_user_id: f.assigned_to_user_id ? +f.assigned_to_user_id : null, exercise_ids: state.picked } });
+  state.picked = []; toast("Комплекс создан"); await loadAll(); render();
+});
+
+// --- Связи ----------------------------------------------------------------------------
+function connectionsView() {
+  const users = state.users.filter(u => u.role === "user");
+  const specs = state.users.filter(u => u.role === "coach" || u.role === "doctor");
+  return `<div class="card"><h2>Новая связь</h2>
+    <form id="cForm" class="grid">
+      <select name="user_id">${users.map(u => `<option value="${u.id}">${esc(userName(u.id))}</option>`).join("")}</select>
+      <select name="specialist_id">${specs.map(u => `<option value="${u.id}">${ROLES[u.role]}: ${esc(userName(u.id))}</option>`).join("")}</select>
+      <select name="status">${Object.entries(CONN).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select>
+      <button class="btn">Создать</button>
+    </form></div>
+  <div class="card"><h2>Связи клиент ↔ специалист (${state.connections.length})</h2><div class="scroll"><table>
+    <tr><th>ID</th><th>Клиент</th><th>Специалист</th><th>Статус</th><th>Создана</th><th></th></tr>
+    ${state.connections.map(c => `<tr><td>${c.id}</td><td>${esc(c.user.email)}</td>
+      <td>${ROLES[c.specialist.role]}: ${esc(c.specialist.email)}</td>
+      <td><select data-cstatus="${c.id}">${Object.entries(CONN).map(([k, v]) => `<option value="${k}" ${k === c.status ? "selected" : ""}>${v}</option>`).join("")}</select></td>
+      <td class="muted">${new Date(c.created_at).toLocaleString("ru")}</td>
+      <td><button class="btn danger small" data-delc="${c.id}">Удалить</button></td></tr>`).join("")}
+  </table></div></div>`;
+}
+const saveConnection = run(async e => {
+  e.preventDefault();
+  const f = Object.fromEntries(new FormData(e.target));
+  await api("/connections", { method: "POST", body: { user_id: +f.user_id, specialist_id: +f.specialist_id, status: f.status } });
+  toast("Связь создана"); await loadAll(); render();
+});
+
+// --- Каркас -------------------------------------------------------------------------
+const TABS = { users: ["Пользователи", usersView], exercises: ["Упражнения", exercisesView],
+               workouts: ["Комплексы", workoutsView], connections: ["Связи", connectionsView] };
+
+function render() {
+  const app = $("#app");
+  if (!me) { app.innerHTML = loginView(); $("#loginForm").onsubmit = doLogin; return; }
+  app.innerHTML = `<header><h1>WarmUp Time</h1>
+      <nav>${Object.entries(TABS).map(([k, [t]]) => `<button data-tab="${k}" class="${k === tab ? "on" : ""}">${t}</button>`).join("")}</nav>
+      <span class="who">${esc(me.email)}</span><button class="btn ghost small" id="logout">Выйти</button></header>
+    <main>${TABS[tab][1]()}</main>`;
+  $("#logout").onclick = logout;
+  $("#userForm") && ($("#userForm").onsubmit = createUser);
+  $("#exForm") && ($("#exForm").onsubmit = saveExercise);
+  $("#exCancel") && ($("#exCancel").onclick = () => { editingExercise = null; render(); });
+  $("#wForm") && ($("#wForm").onsubmit = saveWorkout);
+  $("#cForm") && ($("#cForm").onsubmit = saveConnection);
+}
+
+// Делегирование кликов и изменений: одна точка вместо обработчиков на каждой строке.
+document.addEventListener("click", run(async e => {
+  const d = e.target.dataset || {};
+  if (d.tab) { tab = d.tab; render(); return; }
+  if (d.pick) { state.picked.push(+d.pick); render(); return; }
+  if (d.unpick) { state.picked.splice(+d.unpick, 1); render(); return; }
+  if (d.editex) { editingExercise = +d.editex; render(); scrollTo(0, 0); return; }
+  if (d.block) {
+    const u = state.users.find(x => x.id === +d.block);
+    await api(`/users/${u.id}`, { method: "PATCH", body: { is_active: !u.is_active } });
+  } else if (d.deluser) {
+    if (!confirm("Удалить учётную запись вместе со всеми её данными?")) return;
+    await api(`/users/${d.deluser}`, { method: "DELETE" });
+  } else if (d.delex) {
+    if (!confirm("Удалить упражнение?")) return;
+    await api(`/exercises/${d.delex}`, { method: "DELETE" });
+  } else if (d.delw) {
+    if (!confirm("Удалить комплекс?")) return;
+    await api(`/workouts/${d.delw}`, { method: "DELETE" });
+  } else if (d.delc) {
+    if (!confirm("Удалить связь?")) return;
+    await api(`/connections/${d.delc}`, { method: "DELETE" });
+  } else return;
+  toast("Готово"); await loadAll(); render();
+}));
+document.addEventListener("change", run(async e => {
+  const d = e.target.dataset || {};
+  if (d.role) await api(`/users/${d.role}`, { method: "PATCH", body: { role: e.target.value } });
+  else if (d.cstatus) await api(`/connections/${d.cstatus}`, { method: "PATCH", body: { status: e.target.value } });
+  else return;
+  toast("Сохранено"); await loadAll(); render();
+}));
+
+(async () => {
+  if (token) {
+    try { me = await api("/users/me"); if (me.role !== "admin") throw 0; await loadAll(); }
+    catch { logout(); return; }
+  }
+  render();
+})();
+</script>
+</body>
+</html>

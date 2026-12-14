@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.warmuptime.app.core.LabelAgreementTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-25T11:48:30" hostname="milka-OMEN-by-HP-Laptop-16-c0xxx" time="0.003">
+  <properties/>
+  <testcase name="countsMatchesAndErrors" classname="com.warmuptime.app.core.LabelAgreementTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

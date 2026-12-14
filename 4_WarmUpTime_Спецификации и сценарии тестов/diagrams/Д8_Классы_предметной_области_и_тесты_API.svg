@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1340" viewBox="0 0 3000 1340">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#16202e" text-anchor="start" font-weight="bold">Модель предметной области на сервере и тесты API (pytest)</text>
+<text x="2976.0" y="44.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#55606e" text-anchor="end" font-weight="normal">по рис. 9 ФС; значки — функции tests/test_access_matrix.py</text>
+<rect x="1050.0" y="90.0" width="900.0" height="291.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="1050.0" y="90.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="1500.0" y="109.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="1500.0" y="132.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">User</text>
+<text x="1062.0" y="165.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ email {unique}, role, firstName, lastName</text>
+<text x="1062.0" y="188.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ isActive = true, - passwordHash (bcrypt)</text>
+<line x1="1050" y1="200" x2="1950" y2="200" stroke="#2a62a8" stroke-width="2"/>
+<text x="1062.0" y="223.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ register / login / block / changeRole</text>
+<text x="1062.0" y="246.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ canSee(owner): Boolean — активная связь</text>
+<line x1="1050" y1="258" x2="1950" y2="258" stroke="#2a62a8" stroke-width="2"/>
+<text x="1062.0" y="280.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="1060.0" y="288.0" width="268.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1068.0" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACC-01 register_and_login</text>
+<rect x="1334.8" y="288.0" width="223.9" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1342.8" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACC-02 admin нельзя</text>
+<rect x="1564.6" y="288.0" width="197.6" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1572.6" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACC-03 дубль 409</text>
+<rect x="1768.3" y="288.0" width="148.9" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1776.3" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACC-04 401</text>
+<rect x="1060.0" y="317.0" width="210.2" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1068.0" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACC-07 блокировка</text>
+<rect x="1276.2" y="317.0" width="175.2" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1284.2" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACC-08 пароль</text>
+<rect x="1457.3" y="317.0" width="281.9" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1465.3" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACC-09, ACL-01 users_table</text>
+<rect x="1060.0" y="346.0" width="255.4" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1068.0" y="363.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-SYN-04 Method-Override</text>
+<rect x="30.0" y="90.0" width="900.0" height="308.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="30.0" y="90.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="480.0" y="109.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="480.0" y="132.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">UserProfile</text>
+<text x="42.0" y="165.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ birthDate, weightKg, heightCm</text>
+<text x="42.0" y="188.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ sitLimitMinutes = 30 {10..240}</text>
+<text x="42.0" y="211.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ goals (видит тренер), medicalRestrictions (видит врач)</text>
+<text x="42.0" y="234.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ updatedAt</text>
+<line x1="30" y1="246" x2="930" y2="246" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="269.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ setSitLimit(minutes, author)</text>
+<text x="42.0" y="292.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ viewFor(viewer): ProfileView</text>
+<line x1="30" y1="304" x2="930" y2="304" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="326.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="40.0" y="334.0" width="300.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="48.0" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-02 тренер без мед. данных</text>
+<rect x="346.0" y="334.0" width="277.5" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="354.0" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-03 врач — только лимит</text>
+<rect x="629.5" y="334.0" width="225.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="637.5" y="351.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-04 лимит 5 → 422</text>
+<rect x="40.0" y="363.0" width="207.2" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="48.0" y="380.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-LIM-06 updated_at</text>
+<rect x="253.2" y="363.0" width="278.4" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="261.2" y="380.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ D-09 ProfileFieldsTest (клиент)</text>
+<rect x="2070.0" y="90.0" width="900.0" height="262.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="2070.0" y="90.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="2520.0" y="109.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="2520.0" y="132.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">ActivitySession</text>
+<text x="2082.0" y="165.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ start, end, sittingMinutes, steps</text>
+<text x="2082.0" y="188.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ status: completed | interrupted_by_break | ignored</text>
+<text x="2082.0" y="211.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">UNIQUE (user_id, start_time)</text>
+<line x1="2070" y1="223" x2="2970" y2="223" stroke="#2a62a8" stroke-width="2"/>
+<text x="2082.0" y="246.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ duration(), isTooShort()</text>
+<line x1="2070" y1="258" x2="2970" y2="258" stroke="#2a62a8" stroke-width="2"/>
+<text x="2082.0" y="280.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="2080.0" y="288.0" width="304.4" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2088.0" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-11, SYN-01 sessions_table</text>
+<rect x="2390.4" y="288.0" width="237.6" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2398.4" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-12 конец &lt; начала</text>
+<rect x="2633.9" y="288.0" width="166.4" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2641.9" y="305.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-14 stats</text>
+<rect x="2080.0" y="317.0" width="211.3" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2088.0" y="334.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-SES-01…04 (клиент)</text>
+<rect x="30.0" y="551.0" width="900.0" height="233.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="30.0" y="551.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="480.0" y="570.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="480.0" y="593.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">UserConnection</text>
+<text x="42.0" y="626.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ status: pending | active | revoked</text>
+<text x="42.0" y="649.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ createdAt; UNIQUE (user, specialist)</text>
+<line x1="30" y1="661" x2="930" y2="661" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="684.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ accept() / reject() / revoke()</text>
+<text x="42.0" y="707.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ isActive(): Boolean</text>
+<line x1="30" y1="719" x2="930" y2="719" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="741.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="40.0" y="749.0" width="216.3" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="48.0" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-01…04 lifecycle</text>
+<rect x="262.3" y="749.0" width="188.9" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="270.3" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-06…08 rules</text>
+<rect x="457.2" y="749.0" width="192.7" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="465.2" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-CON-05 сквозной</text>
+<rect x="655.8" y="749.0" width="227.7" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="663.8" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ TC-CON-09 в приложении</text>
+<rect x="1050.0" y="551.0" width="900.0" height="262.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="1050.0" y="551.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="1500.0" y="570.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="1500.0" y="593.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">Workout</text>
+<text x="1062.0" y="626.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ title, type: system | coach_assigned, createdAt</text>
+<text x="1062.0" y="649.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">CHECK type = system ⇔ creator IS NULL</text>
+<line x1="1050" y1="661" x2="1950" y2="661" stroke="#2a62a8" stroke-width="2"/>
+<text x="1062.0" y="684.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ addExercise(e, position) / assignTo(user)</text>
+<text x="1062.0" y="707.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ isAvailableTo(user): Boolean</text>
+<line x1="1050" y1="719" x2="1950" y2="719" stroke="#2a62a8" stroke-width="2"/>
+<text x="1062.0" y="741.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="1060.0" y="749.0" width="201.4" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1068.0" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-07 видимость</text>
+<rect x="1267.4" y="749.0" width="251.3" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1275.4" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-08 user, doctor 403</text>
+<rect x="1524.7" y="749.0" width="221.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1532.7" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-09 тренер CRUD</text>
+<rect x="1060.0" y="778.0" width="201.4" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1068.0" y="795.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-10 системный</text>
+<rect x="2070.0" y="551.0" width="900.0" height="233.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="2070.0" y="551.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="2520.0" y="570.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="2520.0" y="593.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">BreakLog</text>
+<text x="2082.0" y="626.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ triggeredAt, response: accepted | postponed | ignored</text>
+<text x="2082.0" y="649.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ actualDurationSec [0..1]</text>
+<text x="2082.0" y="672.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">UNIQUE (user_id, triggered_at)</text>
+<line x1="2070" y1="684" x2="2970" y2="684" stroke="#2a62a8" stroke-width="2"/>
+<text x="2082.0" y="707.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ accept(sec) / postpone() / ignore()</text>
+<line x1="2070" y1="719" x2="2970" y2="719" stroke="#2a62a8" stroke-width="2"/>
+<text x="2082.0" y="741.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="2080.0" y="749.0" width="223.9" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2088.0" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-13 breaks_table</text>
+<rect x="2309.9" y="749.0" width="192.7" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2317.9" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-SYN-02 сквозной</text>
+<rect x="2508.5" y="749.0" width="211.3" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2516.5" y="766.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-BRK-01…07 (клиент)</text>
+<rect x="30.0" y="1071.0" width="900.0" height="164.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="30.0" y="1071.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="480.0" y="1090.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«service»</text>
+<text x="480.0" y="1113.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">WorkoutGenerator</text>
+<line x1="30" y1="1135" x2="930" y2="1135" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="1158.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ generate(user, maxDifficulty, targetSec {30..900}): Workout</text>
+<line x1="30" y1="1170" x2="930" y2="1170" stroke="#2a62a8" stroke-width="2"/>
+<text x="42.0" y="1192.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="40.0" y="1200.0" width="572.3" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="48.0" y="1217.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-10 generate_personal_workout: ≥ 120 с, сложность ≤ medium</text>
+<rect x="1050.0" y="1071.0" width="900.0" height="164.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="1050.0" y="1071.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="1500.0" y="1090.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="1500.0" y="1113.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">WorkoutExercise</text>
+<text x="1062.0" y="1146.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ position {1..30}, повторы разрешены</text>
+<line x1="1050" y1="1158" x2="1950" y2="1158" stroke="#2a62a8" stroke-width="2"/>
+<line x1="1050" y1="1170" x2="1950" y2="1170" stroke="#2a62a8" stroke-width="2"/>
+<text x="1062.0" y="1192.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="1060.0" y="1200.0" width="244.9" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="1068.0" y="1217.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-09 порядок [3, 1, 3]</text>
+<rect x="2070.0" y="1071.0" width="900.0" height="187.0" rx="0" fill="#ffffff" stroke="#2a62a8" stroke-width="2.4"/>
+<rect x="2070.0" y="1071.0" width="900.0" height="52.0" rx="0" fill="#dce8f5" stroke="#2a62a8" stroke-width="2.4"/>
+<text x="2520.0" y="1090.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#55606e" text-anchor="middle" font-weight="normal">«entity»</text>
+<text x="2520.0" y="1113.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#16202e" text-anchor="middle" font-weight="bold">Exercise</text>
+<text x="2082.0" y="1146.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ title, description, durationSec, difficulty</text>
+<line x1="2070" y1="1158" x2="2970" y2="1158" stroke="#2a62a8" stroke-width="2"/>
+<text x="2082.0" y="1181.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="normal">+ isUsedInWorkouts(): Boolean</text>
+<line x1="2070" y1="1193" x2="2970" y2="1193" stroke="#2a62a8" stroke-width="2"/>
+<text x="2082.0" y="1215.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1b5e20" text-anchor="start" font-weight="bold">Проверяется:</text>
+<rect x="2080.0" y="1223.0" width="246.3" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2088.0" y="1240.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-05 exercises_table</text>
+<rect x="2332.3" y="1223.0" width="260.0" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="2340.3" y="1240.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ TC-ACL-06 в комплексе → 409</text>
+<path d="M930.0,151.6 L1050.0,151.6 L1050.0,148.2" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="970.0" y="128.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">1 : 1</text>
+<path d="M1950.0,148.2 L1950.0,142.4 L2070.0,142.4" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="1958.0" y="137.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">сидит 1 : N</text>
+<path d="M1230.0,381.0 L1230.0,491.0 L480.0,491.0 L480.0,551.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="560.0" y="481.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">клиент / специалист</text>
+<path d="M1500.0,381.0 L1500.0,551.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="1508.0" y="458.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">автор / назначен</text>
+<path d="M1770.0,381.0 L1770.0,491.0 L2520.0,491.0 L2520.0,551.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="2200.0" y="481.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">реагирует 1 : N</text>
+<path d="M1950.0,629.6 L2070.0,629.6 L2070.0,620.9" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="1964.0" y="609.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">предложен</text>
+<path d="M1500.0,813.0 L1500.0,1071.0" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="1508.0" y="934.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">состав 1..30</text>
+<path d="M1950.0,1153.0 L2070.0,1153.0 L2070.0,1127.1" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="1990.0" y="1127.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">N : 1</text>
+<path d="M930.0,1136.6 L1010.0,1136.6 L1010.0,682.0 L1050.0,682.0" fill="none" stroke="#3b4556" stroke-width="2.2" stroke-dasharray="7,5"/>
+<path d="M1036.0,675.5 L1050.0,682.0 L1036.0,688.5" fill="none" stroke="#3b4556" stroke-width="2.2"/>
+<text x="910.0" y="1051.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal" font-style="italic">«create»</text>
+<text x="20.0" y="1307.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16202e" text-anchor="start" font-weight="bold">Значки:</text>
+<rect x="100.0" y="1290.0" width="172.8" height="24.0" rx="11" fill="#e2f3e4" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="108.0" y="1307.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#1b5e20" text-anchor="start" font-weight="normal">✔ автотест, пройден</text>
+<rect x="286.8" y="1290.0" width="242.8" height="24.0" rx="11" fill="#e3edfb" stroke="#1f5fbf" stroke-width="1.4"/>
+<text x="294.8" y="1307.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#123e80" text-anchor="start" font-weight="normal">◆ ручная проверка выполнена</text>
+<rect x="543.7" y="1290.0" width="318.9" height="24.0" rx="11" fill="#f2f2f2" stroke="#8a8f96" stroke-width="1.4" stroke-dasharray="5,3"/>
+<text x="551.7" y="1307.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#4d535a" text-anchor="start" font-weight="normal">○ запланировано (стабилизация, пилот)</text>
+<rect x="876.6" y="1290.0" width="300.3" height="24.0" rx="11" fill="#fdebd9" stroke="#c25b00" stroke-width="1.4"/>
+<text x="884.6" y="1307.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" fill="#8a3c00" text-anchor="start" font-weight="normal">⚠ здесь найдена ошибка, исправлена</text>
+<text x="1200.9" y="1307.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#55606e" text-anchor="start" font-weight="normal">Сервер: 24 теста pytest, каждый на новой БД в памяти с демо-данными</text>
+</svg>

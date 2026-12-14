@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.7, pytest-8.3.4, pluggy-1.7.0 -- /home/milka/milka/nngu/Sem_7/Lebedev/server/.venv/bin/python
+rootdir: /home/milka/milka/nngu/Sem_7/Lebedev/server
+plugins: anyio-4.16.0
+collecting ... collected 24 items
+
+tests/test_access_matrix.py::test_register_and_login PASSED              [  4%]
+tests/test_access_matrix.py::test_cannot_self_register_admin PASSED      [  8%]
+tests/test_access_matrix.py::test_duplicate_email PASSED                 [ 12%]
+tests/test_access_matrix.py::test_wrong_password_and_no_token PASSED     [ 16%]
+tests/test_access_matrix.py::test_blocked_user_cannot_work PASSED        [ 20%]
+tests/test_access_matrix.py::test_users_table PASSED                     [ 25%]
+tests/test_access_matrix.py::test_password_change PASSED                 [ 29%]
+tests/test_access_matrix.py::test_profiles_table PASSED                  [ 33%]
+tests/test_access_matrix.py::test_exercises_table PASSED                 [ 37%]
+tests/test_access_matrix.py::test_exercise_in_use_cannot_be_deleted PASSED [ 41%]
+tests/test_access_matrix.py::test_user_sees_system_and_assigned_workouts PASSED [ 45%]
+tests/test_access_matrix.py::test_user_cannot_modify_workouts PASSED     [ 50%]
+tests/test_access_matrix.py::test_doctor_has_no_workout_access PASSED    [ 54%]
+tests/test_access_matrix.py::test_coach_crud_own_workouts PASSED         [ 58%]
+tests/test_access_matrix.py::test_admin_system_workouts PASSED           [ 62%]
+tests/test_access_matrix.py::test_generate_personal_workout PASSED       [ 66%]
+tests/test_access_matrix.py::test_sessions_table PASSED                  [ 70%]
+tests/test_access_matrix.py::test_session_time_validation PASSED         [ 75%]
+tests/test_access_matrix.py::test_breaks_table PASSED                    [ 79%]
+tests/test_access_matrix.py::test_stats PASSED                           [ 83%]
+tests/test_access_matrix.py::test_connection_lifecycle PASSED            [ 87%]
+tests/test_access_matrix.py::test_connection_rules PASSED                [ 91%]
+tests/test_access_matrix.py::test_method_override_for_patch PASSED       [ 95%]
+tests/test_access_matrix.py::test_profile_updated_at_moves_on_limit_change PASSED [100%]
+
+- generated xml file: /home/milka/milka/nngu/Sem_7/Lebedev/Помощник_защиты/reports/pytest.xml -
+============================= 24 passed in 18.87s ==============================

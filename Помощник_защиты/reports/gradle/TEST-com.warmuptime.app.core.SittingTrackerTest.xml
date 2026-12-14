@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.warmuptime.app.core.SittingTrackerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-25T11:48:30" hostname="milka-OMEN-by-HP-Laptop-16-c0xxx" time="0.004">
+  <properties/>
+  <testcase name="walkingThirtyStepsIsBreak" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.002"/>
+  <testcase name="accumulatesSitting" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.0"/>
+  <testcase name="shortGapBetweenSittingIsBridged" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.0"/>
+  <testcase name="phoneOnTableCountsAsSittingByDefault" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.0"/>
+  <testcase name="shortStandUpDoesNotReset" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.0"/>
+  <testcase name="longGapResetsWithoutBreak" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.001"/>
+  <testcase name="manualBreakResets" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.0"/>
+  <testcase name="longStandingIsBreak" classname="com.warmuptime.app.core.SittingTrackerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
